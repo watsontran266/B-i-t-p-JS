@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài tập JAVASCRIPT</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-100 p-6">
+    <h1 class="text-center text-3xl font-bold text-red-500">Bài Tập JS</h1>
+
+    <div class="mx-auto max-w-3xl bg-white rounded-lg p-6">
+      <!-- Bài 1: Tính tiền lương nhân viên -->
+      <div class="bg-blue-200 rounded-lg mt-6 p-4">
+        <h2 class="font-bold text-indigo-500 mb-2">
+          Bài 1: Tính tiền lương nhân viên
+        </h2>
+        <div class="gap-5">
+          <label class="block text-sm font-medium mb-1"
+            >Số lương trên 1 ngày:
+          </label>
+          <input
+            type="text"
+            id="input-salary"
+            placeholder="Nhập salary: "
+            class="w-full border border-gray-600 rounded p-3"
+          />
+          <!-- thẻ p để hiển thị lỗi nếu có -->
+          <p class="hidden bg-red-200 text-white p-3 rounded-lg mt-1"></p>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium mb-1 mt-2"
+            >Số ngày làm
+          </label>
+          <input
+            type="text"
+            id="input-dayswork"
+            placeholder="Nhập dayworks: "
+            class="w-full border border-gray-600 rounded p-3"
+          />
+          <!-- thẻ p để hiển thị lỗi nếu có -->
+          <p
+            id="result-salary"
+            class="bg-[#D1E7DD] text-black p-3 rounded-lg mt-1"
+          ></p>
+        </div>
+        <button id="btn-salary" class="bg-indigo-500 text-white p-2 rounded-lg mt-2">
+          Tính lương
+        </button>
+      </div>
+      <!-- bài 2 : Tính giá trị trung bình  -->
+      <div class="bg-blue-200 rounded-lg mt-6 p-4">
+        <h2 class="font-bold text-indigo-500 mb-2">
+          bài 2 : Tính giá trị trung bình
+        </h2>
+        <div>
+          <label class="block text-sm font-medium mb-1">Nhập số thứ 1</label>
+          <input
+            type="number"
+            id="input-numb1"
+            placeholder="nhập số "
+            class="w-full border border-gray-600 rounded p-3"
+          />
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1">Nhập số thứ 2</label>
+          <input
+            type="number"
+            id="input-numb2"
+            placeholder="nhập số "
+            class="w-full border border-gray-600 rounded p-3"
+          />
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1">Nhập số thứ 3</label>
+          <input
+            type="number"
+            id="input-numb3"
+            placeholder="nhập số "
+            class="w-full border border-gray-600 rounded p-3"
+          />
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1">Nhập số thứ 4</label>
+          <input
+            type="number"
+            id="input-numb4"
+            placeholder="nhập số"
+            class="w-full border border-gray-600 rounded p-3"
+          />
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1">Nhập số thứ 5</label>
+          <input
+            type="number"
+            id="input-numb5"
+            placeholder="nhập số "
+            class="w-full border border-gray-600 rounded p-3"
+          />
+        </div>
+        <button id="btn-avg" class="bg-indigo-500 text-white p-2 rounded-lg mt-2">
+          Tính giá trị trung bình
+        </button>
+        <p id="result-avg"
+         class="bg-[#D1E7DD] text-black p-3 rounded-lg mt-1"></p>
+      </div>
+      <!-- bài 3: Quy đổi tiền tệ  -->
+      <div class="bg-blue-200 rounded-lg mt-6 p-4">
+        <h2 class="font-bold text-indigo-500 mb-2">Bài 3: Quy đổi tiền tệ</h2>
+        <div>
+          <label class="block text-sm font-medium mb-1"
+            >Hãy nhập số tiền USD$ cần quy đổi
+          </label>
+          <input
+            type="number"
+            id="input-money"
+            placeholder="nhập số tiền"
+            class="w-full border border-gray-600 rounded p-3"
+          />
+         
+        </div>
+        <button id="btn" class="bg-indigo-500 text-white p-2 rounded-lg mt-2">
+          Quy đổi
+        </button>
+
+        <p
+          id="result-money"
+          class="bg-[#D1E7DD] text-black p-3 rounded-lg mt-1"
+        ></p>
+      </div>
+      <!-- Bài 4: Tính chu vi, diện tích hình chữ nhật -->
+      <div class="bg-blue-200 rounded-lg mt-6 p-4">
+        <h2 class="font-bold text-indigo-500 mb-2">
+          Bài 4: tính chu vi, diện tích hình chữ nhật
+        </h2>
+        <div>
+          <label class="block text-sm font-medium mb-1">Chiều dài: </label>
+          <input
+            type="text"
+            id="input-width"
+            placeholder="Nhập chiều dài: "
+            class="w-full border border-gray-600 rounded p-3"
+          />
+          <!-- thẻ p để hiển thị lỗi nếu có -->
+          <p class="hidden bg-red-200 text-white p-3 rounded-lg mt-1"></p>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium mb-1 mt-2"
+            >Chiều rộng:
+          </label>
+          <input
+            type="text"
+            id="input-height"
+            placeholder="Nhập chiều rộng: "
+            class="w-full border border-gray-600 rounded p-3"
+          />
+          <!-- thẻ p để hiển thị lỗi nếu có -->
+          <p
+            id="result-hcn"
+            class="bg-[#D1E7DD] text-black p-3 rounded-lg mt-1"
+          ></p>
+        </div>
+
+        <button
+          id="btn-hcn"
+          class="bg-indigo-500 text-white p-2 rounded-lg mt-2"
+        >
+          Tính toán
+        </button>
+      </div>
+      <!-- Bài 5: Tính tổng 2 ký số  -->
+      <div class="bg-blue-200 rounded-lg mt-6 p-4">
+        <div>
+          <h2 class="font-bold text-indigo-500 mb-2">
+            Bài 5: Tính tổng 2 ký số
+          </h2>
+          <label class="block text-sm font-medium mb-1"
+            >Mời bạn nhập số có 2 chữ số:
+          </label>
+          <input
+            type="text"
+            id="input-number"
+            placeholder="Nhập số có 2 chữ số: "
+            class="w-full border border-gray-600 rounded p-3"
+          />
+          <!-- thẻ p để hiển thị lỗi nếu có -->
+          <p class="hidden bg-red-200 text-white p-3 rounded-lg mt-1"></p>
+        </div>
+
+        <button
+          id="btn-calc"
+          class="bg-indigo-500 text-white p-2 rounded-lg mt-2"
+        >
+          Kết quả
+        </button>
+
+        <p
+          id="result-calc"
+          class="bg-[#D1E7DD] text-black p-3 rounded-lg mt-1"
+        ></p>
+      </div>
+    </div>
+    <script src="./js/bai1.js"></script>
+    <script src="./js/bai2.js"></script>
+    <script src="./js/bai3.js"></script>
+    <script src="./js/bai4.js"></script>
+    <script src="./js/bai5.js"></script>
+  </body>
+</html>
